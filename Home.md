@@ -1,10 +1,22 @@
 # Welcome to the jp1200-uppsats wiki!
 
 ## What Subject
+Att lära sig japansk grammatik med datorstöd
 
 ## Why
+Det finns många språkinlärningsprogram att tillgå, men de är ofta inte anpassade till vare sig japanska eller grammatikinlärning.
+
+Därför vore det intressant att se om det går att göra enkla grammatikövningar, anpassade specifikt för japansk inlärning i en svensk miljö.
 
 ## How
+1. Gör en snabb översikt över vad som finns idag inom japansk-orienterad datorlingvistik.
+2. Skillnader mellan analys för andra ändamål, forskning, översättning, inmating o.s.v., och analys i utbildningssyfte.
+3. Vilka egenskaper i japanskan gör det mer eller mindre lätt att analysera maskinellt.
+4. Beskriv fördelar/nackdelar med en egen implementation.
+5. Presentera bakomliggande idé om hur övningarna ska läggas upp, och varför.
+6. Gör ett antal egna övningar.
+7. Presentera grammatikövningarna.
+8. Hur går man vidare.
 
 ## Reference Ideas
 * Grammatikfestivalen om Göteborgsdialekter
@@ -15,3 +27,6 @@
 * jmdictionary
 * Leta upp artikel om Google Translate (Hacker News?)
 * Leta upp info om hur förslag genereras vid hiragana-inmatning
+* http://web.stanford.edu/group/cslipublications/cslipublications/pdf/RJNLP-Ch1.pdf
+* Refererade resurser i ovanstående pdf
+
