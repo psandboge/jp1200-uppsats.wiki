@@ -14,10 +14,10 @@ Därför vore det intressant att se om det går att göra enkla grammatikövning
 3. Vilka egenskaper i japanskan gör det mer eller mindre lätt att analysera maskinellt.
 4. Beskriv fördelar/nackdelar med en egen implementation.
 5. Presentera bakomliggande idé om hur övningarna ska läggas upp, och varför.
-5.0. Skapa rå text från grundord genom att applicera regler jämfört med att transformera ordrepresentationer.
-5.1. Givet ett ord på grundform, generera böjning och jämför med användarens input.
-5.2. Givet ett ord på grundform, applicera flera böjningar i rad och jämför med användarens input.
-5.3. Givet en enkel mening på svenska, ta användarens input och försök matcha mot japanska grammatikregler
+    Att skapa rå text från grundord genom att applicera regler jämfört med att transformera ordrepresentationer.
+    Givet ett ord på grundform, generera böjning och jämför med användarens input.
+    Givet ett ord på grundform, applicera flera böjningar i rad och jämför med användarens input.
+    Givet en enkel mening på svenska, ta användarens input och försök matcha mot japanska grammatikregler
 6. Gör ett antal egna övningar.
 7. Presentera grammatikövningarna.
 8. Hur går man vidare.
