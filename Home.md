@@ -13,14 +13,32 @@ Därför vore det intressant att se om det går att göra enkla grammatikövning
 2. Skillnader mellan analys för andra ändamål, forskning, översättning, inmating o.s.v., och analys i utbildningssyfte.
 3. Vilka egenskaper i japanskan gör det mer eller mindre lätt att analysera maskinellt.
 4. Beskriv fördelar/nackdelar med en egen implementation.
-5. Presentera bakomliggande idé om hur övningarna ska läggas upp, och varför.
+5. Presentera bakomliggande idé om hur övningarna ska läggas upp, och varför:
+    
     Att skapa rå text från grundord genom att applicera regler jämfört med att transformera ordrepresentationer.
+    
     Givet ett ord på grundform, generera böjning och jämför med användarens input.
+    
     Givet ett ord på grundform, applicera flera böjningar i rad och jämför med användarens input.
+    
     Givet en enkel mening på svenska, ta användarens input och försök matcha mot japanska grammatikregler
-6. Gör ett antal egna övningar.
-7. Presentera grammatikövningarna.
-8. Hur går man vidare.
+6. Gör ett antal egna övningar:
+   
+    Råtext-varianten, färdiga övningar.
+
+    Exempel på ordrepresenation med enstaka transformeringar.
+7. Presentera grammatikövningarna:
+
+    Beskriv hur övningarna är utformade.
+
+    Beskrivning av hur övningar skulle kunna utformas baserat på ordrepresentationsexemplet.
+8. Hur går man vidare:
+
+    Testa övningar på studenter och mät utfall.
+
+    Utveckla övningar.
+
+    Gör en djupare sökning på vad andra har gjort inom området.
 
 ## Reference Ideas
 * Grammatikfestivalen om Göteborgsdialekter
