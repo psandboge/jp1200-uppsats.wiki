@@ -52,4 +52,7 @@ Därför vore det intressant att se om det går att göra enkla grammatikövning
 * http://web.stanford.edu/group/cslipublications/cslipublications/pdf/RJNLP-Ch1.pdf
 * Refererade resurser i ovanstående pdf
 * Intervjua sensei om första intryck av grammatikövningar
+* https://research.googleblog.com/2016/09/a-neural-network-for-machine.html
+* https://research.googleblog.com/2015/07/how-google-translate-squeezes-deep.html
+* https://arxiv.org/abs/1609.08144 Google machine translation article
 
