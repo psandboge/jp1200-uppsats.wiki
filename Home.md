@@ -56,4 +56,5 @@ Därför vore det intressant att se om det går att göra enkla grammatikövning
 * https://research.googleblog.com/2015/07/how-google-translate-squeezes-deep.html
 * https://arxiv.org/abs/1609.08144 Google machine translation article
 * Leta upp artikel om att det är effektiv inlärning att lära ut till en robot.
+* https://github.com/Babylonpartners/fastText_multilingual
 
