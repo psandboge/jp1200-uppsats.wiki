@@ -57,4 +57,5 @@ Därför vore det intressant att se om det går att göra enkla grammatikövning
 * https://arxiv.org/abs/1609.08144 Google machine translation article
 * Leta upp artikel om att det är effektiv inlärning att lära ut till en robot.
 * https://github.com/Babylonpartners/fastText_multilingual
+* http://cs.stanford.edu/~merrie/papers/search_linguistic.pdf
 
